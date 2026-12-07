@@ -1,0 +1,156 @@
+{
+  "seed": 10226,
+  "layers": [
+    [
+      "S"
+    ],
+    [
+      "A",
+      "B"
+    ],
+    [
+      "C",
+      "D",
+      "E"
+    ],
+    [
+      "F",
+      "G",
+      "H"
+    ],
+    [
+      "I",
+      "J"
+    ],
+    [
+      "T"
+    ]
+  ],
+  "source": "S",
+  "sink": "T",
+  "demand_m3_h": 85,
+  "growth_factor": 1.2,
+  "overload_factor": 0.6,
+  "arcs": [
+    {
+      "u": "S",
+      "v": "A",
+      "capacity": 57,
+      "cost": 1
+    },
+    {
+      "u": "S",
+      "v": "B",
+      "capacity": 46,
+      "cost": 6
+    },
+    {
+      "u": "A",
+      "v": "C",
+      "capacity": 23,
+      "cost": 1
+    },
+    {
+      "u": "A",
+      "v": "D",
+      "capacity": 20,
+      "cost": 6
+    },
+    {
+      "u": "A",
+      "v": "E",
+      "capacity": 13,
+      "cost": 3
+    },
+    {
+      "u": "B",
+      "v": "D",
+      "capacity": 24,
+      "cost": 8
+    },
+    {
+      "u": "B",
+      "v": "E",
+      "capacity": 27,
+      "cost": 5
+    },
+    {
+      "u": "C",
+      "v": "F",
+      "capacity": 18,
+      "cost": 4
+    },
+    {
+      "u": "C",
+      "v": "G",
+      "capacity": 13,
+      "cost": 4
+    },
+    {
+      "u": "D",
+      "v": "F",
+      "capacity": 17,
+      "cost": 6
+    },
+    {
+      "u": "D",
+      "v": "G",
+      "capacity": 17,
+      "cost": 9
+    },
+    {
+      "u": "D",
+      "v": "H",
+      "capacity": 12,
+      "cost": 3
+    },
+    {
+      "u": "E",
+      "v": "G",
+      "capacity": 16,
+      "cost": 4
+    },
+    {
+      "u": "E",
+      "v": "H",
+      "capacity": 26,
+      "cost": 8
+    },
+    {
+      "u": "F",
+      "v": "I",
+      "capacity": 27,
+      "cost": 3
+    },
+    {
+      "u": "G",
+      "v": "I",
+      "capacity": 18,
+      "cost": 6
+    },
+    {
+      "u": "G",
+      "v": "J",
+      "capacity": 22,
+      "cost": 7
+    },
+    {
+      "u": "H",
+      "v": "J",
+      "capacity": 29,
+      "cost": 5
+    },
+    {
+      "u": "I",
+      "v": "T",
+      "capacity": 57,
+      "cost": 4
+    },
+    {
+      "u": "J",
+      "v": "T",
+      "capacity": 52,
+      "cost": 7
+    }
+  ]
+}
