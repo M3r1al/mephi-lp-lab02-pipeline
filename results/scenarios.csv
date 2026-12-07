@@ -1,0 +1,5 @@
+﻿scenario,arc,capacity,max_status,max_flow,demand,contract_status,served,unmet,cost_at_max,cost_at_served
+Базовый,S→A,57.0,optimal,96.0,85,optimal,85,0,2292.0,1885.0
+Перегрузка,S→A,34.199999999999996,optimal,80.19999999999999,85,infeasible,80.19999999999999,4.800000000000011,1874.3999999999996,1874.3999999999996
+Рост спроса,S→A,57.0,optimal,96.0,102.0,infeasible,96.0,6.0,2292.0,2292.0
+Отказ дуги,S→A,0.0,optimal,46.0,85,infeasible,46.0,39.0,1248.0,1248.0
